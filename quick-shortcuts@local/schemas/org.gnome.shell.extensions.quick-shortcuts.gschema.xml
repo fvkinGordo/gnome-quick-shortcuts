@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quick-shortcuts"
+          path="/org/gnome/shell/extensions/quick-shortcuts/">
+
+    <key name="resolve-conflicts" type="b">
+      <default>true</default>
+      <summary>Reemplazar atajos conflictivos de GNOME automáticamente</summary>
+      <description>Al activar la extensión, libera temporalmente los atajos por defecto de GNOME que chocan (como Super+V, Super+P o Super+N) y los restaura al desactivar la extensión.</description>
+    </key>
+
+    <key name="show-osd" type="b">
+      <default>true</default>
+      <summary>Mostrar OSD en toggles rápidos</summary>
+      <description>Muestra el indicador en pantalla al alternar No molestar, Modo oscuro o Luz nocturna.</description>
+    </key>
+
+    <key name="open-audio-output-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Salida de audio</summary>
+    </key>
+    <key name="open-audio-output" type="as">
+      <default>['&lt;Super&gt;v']</default>
+      <summary>Abrir salida de audio</summary>
+    </key>
+
+    <key name="open-audio-input-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Entrada de audio</summary>
+    </key>
+    <key name="open-audio-input" type="as">
+      <default>['&lt;Super&gt;i']</default>
+      <summary>Abrir entrada de audio</summary>
+    </key>
+
+    <key name="open-wifi-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Wi-Fi</summary>
+    </key>
+    <key name="open-wifi" type="as">
+      <default>['&lt;Super&gt;w']</default>
+      <summary>Abrir menú de Wi-Fi</summary>
+    </key>
+
+    <key name="open-bluetooth-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Bluetooth</summary>
+    </key>
+    <key name="open-bluetooth" type="as">
+      <default>['&lt;Super&gt;b']</default>
+      <summary>Abrir menú de Bluetooth</summary>
+    </key>
+
+    <key name="open-power-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Modo de energía</summary>
+    </key>
+    <key name="open-power" type="as">
+      <default>['&lt;Super&gt;p']</default>
+      <summary>Abrir menú de energía</summary>
+    </key>
+
+    <key name="toggle-dnd-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para No molestar</summary>
+    </key>
+    <key name="toggle-dnd" type="as">
+      <default>['&lt;Super&gt;n']</default>
+      <summary>Alternar No molestar</summary>
+    </key>
+
+    <key name="toggle-dark-mode-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Modo oscuro</summary>
+    </key>
+    <key name="toggle-dark-mode" type="as">
+      <default>['&lt;Super&gt;d']</default>
+      <summary>Alternar Modo oscuro</summary>
+    </key>
+
+    <key name="toggle-night-light-enabled" type="b">
+      <default>true</default>
+      <summary>Habilitar atajo para Luz nocturna</summary>
+    </key>
+    <key name="toggle-night-light" type="as">
+      <default>['&lt;Super&gt;g']</default>
+      <summary>Alternar Luz nocturna</summary>
+    </key>
+
+  </schema>
+</schemalist>

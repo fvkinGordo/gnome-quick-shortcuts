@@ -1,0 +1,11 @@
+{
+  "name": "Quick Shortcuts",
+  "description": "Atajos de teclado estilo Windows (Super + tecla) para abrir submenús del Centro de Control (Audio Output, Entrada, Wi-Fi, Bluetooth, Energía) y alternar controles rápidos en GNOME Shell 51.",
+  "uuid": "quick-shortcuts@local",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.quick-shortcuts",
+  "url": "https://github.com/fvkinGordo/gnome-quick-shortcuts",
+  "version": 1
+}
